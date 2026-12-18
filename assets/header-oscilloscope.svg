@@ -1,1 +1,196 @@
-<svg xmlns="http://www.w3.org/2000/svg"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 270" width="900" height="270" role="img" aria-label="KRIXOKO Polyglot Systems Lab Oscilloscope Header">
+  <defs>
+    <linearGradient id="chassisGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#131922"/>
+      <stop offset="100%" stop-color="#0A0E14"/>
+    </linearGradient>
+    <linearGradient id="screenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07131A"/>
+      <stop offset="100%" stop-color="#040A0F"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="65%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glowCyan" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="glowGreen" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="scopeClip">
+      <rect x="492" y="56" width="376" height="178" rx="8"/>
+    </clipPath>
+    <pattern id="scopeGrid" width="24" height="24" patternUnits="userSpaceOnUse" x="492" y="56">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#163240" stroke-width="0.8"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; }
+    .led-pulse { animation: pulse 2.2s ease-in-out infinite; }
+    .led-blink { animation: blink 1.4s steps(2, start) infinite; }
+    .wave-scroll-1 { animation: scrollWave1 4.2s linear infinite; }
+    .wave-scroll-2 { animation: scrollWave2 5.6s linear infinite; }
+    .scan-bar { animation: scanY 4.8s linear infinite; }
+    .packet-run { stroke-dasharray: 18 140; animation: packetMove 3.2s linear infinite; }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0.25; }
+    }
+    @keyframes scrollWave1 {
+      from { transform: translateX(0px); }
+      to { transform: translateX(-180px); }
+    }
+    @keyframes scrollWave2 {
+      from { transform: translateX(0px); }
+      to { transform: translateX(-180px); }
+    }
+    @keyframes scanY {
+      from { transform: translateY(-30px); }
+      to { transform: translateY(190px); }
+    }
+    @keyframes packetMove {
+      from { stroke-dashoffset: 158; }
+      to { stroke-dashoffset: 0; }
+    }
+  </style>
+
+  <!-- Outer Hardware Chassis -->
+  <rect x="2" y="2" width="896" height="266" rx="14" fill="url(#chassisGrad)" stroke="#243040" stroke-width="1.5"/>
+  <rect x="8" y="8" width="884" height="254" rx="10" fill="none" stroke="#1B2533" stroke-width="1"/>
+
+  <!-- Corner Screws -->
+  <g stroke="#334155" stroke-width="1.2" fill="#0F172A">
+    <circle cx="22" cy="22" r="4.5"/><line x1="19.5" y1="19.5" x2="24.5" y2="24.5"/>
+    <circle cx="878" cy="22" r="4.5"/><line x1="875.5" y1="19.5" x2="880.5" y2="24.5"/>
+    <circle cx="22" cy="248" r="4.5"/><line x1="19.5" y1="245.5" x2="24.5" y2="250.5"/>
+    <circle cx="878" cy="248" r="4.5"/><line x1="875.5" y1="245.5" x2="880.5" y2="250.5"/>
+  </g>
+
+  <!-- Top Instrument Header Bar -->
+  <line x1="34" y1="40" x2="866" y2="40" stroke="#1E293B" stroke-width="1"/>
+  <text x="36" y="29" class="mono" font-size="10.5" fill="#64748B" letter-spacing="1.4">INSTRUMENT // KR-X0 POLYGLOT SYSTEMS LAB</text>
+
+  <!-- Status LEDs Top Right -->
+  <g transform="translate(650, 20)">
+    <circle cx="0" cy="5" r="3.5" fill="#10B981" filter="url(#glowGreen)" class="led-pulse"/>
+    <text x="9" y="8.5" class="mono" font-size="9.5" fill="#94A3B8">PWR</text>
+
+    <circle cx="52" cy="5" r="3.5" fill="#22D3EE" filter="url(#glowCyan)"/>
+    <text x="61" y="8.5" class="mono" font-size="9.5" fill="#94A3B8">USB/BUS</text>
+
+    <circle cx="128" cy="5" r="3.5" fill="#F59E0B" class="led-blink"/>
+    <text x="137" y="8.5" class="mono" font-size="9.5" fill="#94A3B8">TX/RX</text>
+
+    <rect x="180" y="-3" width="36" height="16" rx="3" fill="#0F2922" stroke="#10B981" stroke-width="0.8"/>
+    <text x="198" y="8.5" text-anchor="middle" class="mono" font-size="9" font-weight="700" fill="#34D399">LIVE</text>
+  </g>
+
+  <!-- Left Panel: Identity & Telemetry -->
+  <g transform="translate(36, 62)">
+    <!-- Subtle Accent Tag -->
+    <rect x="0" y="0" width="194" height="20" rx="4" fill="#0E2230" stroke="#1E4E68" stroke-width="0.9"/>
+    <text x="10" y="13.5" class="mono" font-size="10" fill="#38BDF8" letter-spacing="0.8">SYSTEMS · HARDWARE · APPS</text>
+
+    <!-- Main Wordmark -->
+    <text x="0" y="66" class="mono" font-size="46" font-weight="800" fill="url(#titleGrad)" letter-spacing="4">KRIXOKO</text>
+
+    <!-- Animated Signal Divider -->
+    <line x1="0" y1="80" x2="424" y2="80" stroke="#1E293B" stroke-width="1.5"/>
+    <line x1="0" y1="80" x2="424" y2="80" stroke="#22D3EE" stroke-width="2" class="packet-run" filter="url(#glowCyan)"/>
+
+    <!-- Subtitle -->
+    <text x="0" y="101" class="sans" font-size="13" fill="#CBD5E1" font-weight="500">From USB/UVC &amp; CAD/PLM internals to shipped apps &amp; AI/MCP.</text>
+    <text x="0" y="120" class="mono" font-size="9.6" fill="#64748B">Kotlin · Python · TS/JS · C#/.NET · Rust · Luau · Dart · Java · Go · SQL</text>
+
+    <!-- Hardware Metric Modules -->
+    <g transform="translate(0, 138)">
+      <rect x="0" y="0" width="98" height="40" rx="6" fill="#0D141D" stroke="#1F2C3D" stroke-width="1"/>
+      <text x="10" y="15" class="mono" font-size="8.5" fill="#64748B" letter-spacing="0.8">REPOSITORIES</text>
+      <text x="10" y="32" class="mono" font-size="15" font-weight="700" fill="#38BDF8">200+</text>
+
+      <rect x="108" y="0" width="106" height="40" rx="6" fill="#0D141D" stroke="#1F2C3D" stroke-width="1"/>
+      <text x="118" y="15" class="mono" font-size="8.5" fill="#64748B" letter-spacing="0.8">SHIPPED APPS</text>
+      <text x="118" y="32" class="mono" font-size="15" font-weight="700" fill="#34D399">60+</text>
+
+      <rect x="224" y="0" width="94" height="40" rx="6" fill="#0D141D" stroke="#1F2C3D" stroke-width="1"/>
+      <text x="234" y="15" class="mono" font-size="8.5" fill="#64748B" letter-spacing="0.8">LANGUAGES</text>
+      <text x="234" y="32" class="mono" font-size="15" font-weight="700" fill="#A78BFA">12</text>
+
+      <rect x="328" y="0" width="96" height="40" rx="6" fill="#0D141D" stroke="#1F2C3D" stroke-width="1"/>
+      <text x="338" y="15" class="mono" font-size="8.5" fill="#64748B" letter-spacing="0.8">INDUSTRIES</text>
+      <text x="338" y="32" class="mono" font-size="15" font-weight="700" fill="#F59E0B">08</text>
+    </g>
+  </g>
+
+  <!-- Right Panel: Live Oscilloscope Viewport -->
+  <rect x="490" y="54" width="380" height="182" rx="10" fill="#060B10" stroke="#223244" stroke-width="1.5"/>
+  <rect x="492" y="56" width="376" height="178" rx="8" fill="url(#screenGrad)"/>
+  <rect x="492" y="56" width="376" height="178" rx="8" fill="url(#scopeGrid)"/>
+
+  <!-- Center Crosshair Axes -->
+  <line x1="492" y1="145" x2="868" y2="145" stroke="#1E3F50" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="680" y1="56" x2="680" y2="234" stroke="#1E3F50" stroke-width="1" stroke-dasharray="3 3"/>
+
+  <!-- Clipped Animated Scope Traces -->
+  <g clip-path="url(#scopeClip)">
+    <g class="wave-scroll-1" filter="url(#glowCyan)">
+      <path d="M 492 108
+               C 512 108, 518 76, 537 76
+               C 556 76, 562 132, 582 132
+               C 602 132, 610 92, 627 92
+               C 644 92, 654 118, 672 108
+               C 692 108, 698 76, 717 76
+               C 736 76, 742 132, 762 132
+               C 782 132, 790 92, 807 92
+               C 824 92, 834 118, 852 108
+               C 872 108, 878 76, 897 76
+               C 916 76, 922 132, 942 132
+               C 962 132, 970 92, 987 92
+               C 1004 92, 1014 118, 1032 108
+               C 1052 108, 1058 76, 1077 76"
+            fill="none" stroke="#22D3EE" stroke-width="2.1"/>
+    </g>
+
+    <g class="wave-scroll-2" filter="url(#glowGreen)">
+      <path d="M 492 188 L 510 188 L 510 158 L 534 158 L 534 188 L 548 188 L 548 158 L 560 158 L 560 188 L 592 188 L 592 158 L 624 158 L 624 188 L 644 188 L 644 158 L 656 158 L 656 188 L 672 188
+               L 690 188 L 690 158 L 714 158 L 714 188 L 728 188 L 728 158 L 740 158 L 740 188 L 772 188 L 772 158 L 804 158 L 804 188 L 824 188 L 824 158 L 836 158 L 836 188 L 852 188
+               L 870 188 L 870 158 L 894 158 L 894 188 L 908 188 L 908 158 L 920 158 L 920 188 L 952 188 L 952 158 L 984 158 L 984 188 L 1004 188 L 1004 158 L 1016 158 L 1016 188 L 1032 188
+               L 1050 188 L 1050 158 L 1074 158 L 1074 188"
+            fill="none" stroke="#34D399" stroke-width="1.9"/>
+    </g>
+
+    <rect x="492" y="56" width="376" height="28" fill="url(#scanGrad)" class="scan-bar"/>
+  </g>
+
+  <!-- Scope OSD Overlay Labels -->
+  <text x="504" y="72" class="mono" font-size="9.5" fill="#22D3EE" font-weight="700">CH1  HW/UVC/DSP</text>
+  <text x="772" y="72" class="mono" font-size="9" fill="#64748B">500 MSa/s</text>
+
+  <text x="504" y="224" class="mono" font-size="9.5" fill="#34D399" font-weight="700">CH2  PLM/MCP/SYS</text>
+  <text x="734" y="224" class="mono" font-size="9" fill="#F59E0B">TRIG: AUTO · 12-CH</text>
+
+  <!-- Bottom Hardware Footer Strip -->
+  <text x="36" y="253" class="mono" font-size="9" fill="#475569" letter-spacing="1">GITHUB.COM/KRIXOKO  ·  POLYGLOT HARDWARE &amp; SOFTWARE ARCHITECTURE</text>
+  <text x="742" y="253" class="mono" font-size="9" fill="#475569" letter-spacing="0.8">SN: KR-2026-8D12L</text>
+</svg>

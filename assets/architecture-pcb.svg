@@ -1,0 +1,250 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 546" width="900" height="546" role="img" aria-label="KRIXOKO PCB Industry &amp; Domain Architecture">
+  <defs>
+    <linearGradient id="pcbBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0C1219"/>
+      <stop offset="100%" stop-color="#070B10"/>
+    </linearGradient>
+    <linearGradient id="coreGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#142030"/>
+      <stop offset="100%" stop-color="#0A111B"/>
+    </linearGradient>
+    <linearGradient id="goldPad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FCD34D"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+    <pattern id="pcbDots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="9" cy="9" r="0.85" fill="#182534"/>
+    </pattern>
+    <filter id="traceGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; }
+    .pulse-a { stroke-dasharray: 14 140; animation: flow 2.8s linear infinite; }
+    .pulse-b { stroke-dasharray: 14 140; animation: flow 3.3s linear infinite -0.9s; }
+    .pulse-c { stroke-dasharray: 14 140; animation: flow 3.0s linear infinite -1.7s; }
+    .pulse-d { stroke-dasharray: 14 140; animation: flow 3.6s linear infinite -2.2s; }
+    .core-ring { animation: breathe 3s ease-in-out infinite; }
+    @keyframes flow {
+      from { stroke-dashoffset: 154; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes breathe {
+      0%, 100% { opacity: 0.9; }
+      50% { opacity: 0.35; }
+    }
+  </style>
+
+  <rect x="2" y="2" width="896" height="542" rx="14" fill="url(#pcbBg)" stroke="#223041" stroke-width="1.5"/>
+  <rect x="6" y="6" width="888" height="534" rx="11" fill="url(#pcbDots)"/>
+
+  <line x1="24" y1="40" x2="876" y2="40" stroke="#1C2836" stroke-width="1"/>
+  <text x="26" y="28" class="mono" font-size="10.5" fill="#94A3B8" font-weight="700" letter-spacing="1.2">PCB-01 // DOMAIN &amp; INDUSTRY ARCHITECTURE</text>
+  <text x="646" y="28" class="mono" font-size="9.5" fill="#64748B" letter-spacing="0.8">8 INDUSTRY MODULES · FULL-STACK BUS</text>
+
+  <g fill="none" stroke="#1E3044" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path id="tL1" d="M 358 232 L 336 232 L 320 109 L 304 109"/>
+    <path id="tL2" d="M 358 258 L 332 258 L 322 225 L 304 225"/>
+    <path id="tL3" d="M 358 294 L 332 294 L 322 341 L 304 341"/>
+    <path id="tL4" d="M 358 320 L 336 320 L 320 457 L 304 457"/>
+    <path id="tR1" d="M 542 232 L 564 232 L 580 109 L 596 109"/>
+    <path id="tR2" d="M 542 258 L 568 258 L 578 225 L 596 225"/>
+    <path id="tR3" d="M 542 294 L 568 294 L 578 341 L 596 341"/>
+    <path id="tR4" d="M 542 320 L 564 320 L 580 457 L 596 457"/>
+    <path d="M 435 162 L 435 204"/>
+    <path d="M 465 162 L 465 204"/>
+    <path d="M 435 348 L 435 390"/>
+    <path d="M 465 348 L 465 390"/>
+  </g>
+
+  <g fill="none" stroke-width="2.2" stroke-linecap="round" filter="url(#traceGlow)">
+    <path d="M 358 232 L 336 232 L 320 109 L 304 109" stroke="#22D3EE" class="pulse-a"/>
+    <path d="M 358 258 L 332 258 L 322 225 L 304 225" stroke="#34D399" class="pulse-b"/>
+    <path d="M 358 294 L 332 294 L 322 341 L 304 341" stroke="#F59E0B" class="pulse-c"/>
+    <path d="M 358 320 L 336 320 L 320 457 L 304 457" stroke="#38BDF8" class="pulse-d"/>
+    <path d="M 542 232 L 564 232 L 580 109 L 596 109" stroke="#A78BFA" class="pulse-b"/>
+    <path d="M 542 258 L 568 258 L 578 225 L 596 225" stroke="#2DD4BF" class="pulse-c"/>
+    <path d="M 542 294 L 568 294 L 578 341 L 596 341" stroke="#FB7185" class="pulse-d"/>
+    <path d="M 542 320 L 564 320 L 580 457 L 596 457" stroke="#A3E635" class="pulse-a"/>
+  </g>
+
+  <g fill="#0A0F16" stroke="#D97706" stroke-width="1.4">
+    <circle cx="320" cy="109" r="3"/><circle cx="322" cy="225" r="3"/>
+    <circle cx="322" cy="341" r="3"/><circle cx="320" cy="457" r="3"/>
+    <circle cx="580" cy="109" r="3"/><circle cx="578" cy="225" r="3"/>
+    <circle cx="578" cy="341" r="3"/><circle cx="580" cy="457" r="3"/>
+  </g>
+
+  <g transform="translate(362, 58)">
+    <rect x="0" y="0" width="176" height="104" rx="8" fill="#0D1520" stroke="#233346" stroke-width="1.1"/>
+    <text x="12" y="18" class="mono" font-size="8.5" fill="#64748B" letter-spacing="0.9">XTAL // SYSTEM BRIDGE</text>
+    <line x1="12" y1="25" x2="164" y2="25" stroke="#1C2938" stroke-width="1"/>
+    <text x="12" y="42" class="mono" font-size="9.5" fill="#E2E8F0">HW &lt;─&gt; OS &lt;─&gt; CLOUD</text>
+    <text x="12" y="59" class="mono" font-size="8.8" fill="#38BDF8">● USB / UVC / Serial</text>
+    <text x="12" y="75" class="mono" font-size="8.8" fill="#34D399">● PLM / CAD / REST</text>
+    <text x="12" y="91" class="mono" font-size="8.8" fill="#A78BFA">● LLM / MCP / Wasm</text>
+  </g>
+
+  <g transform="translate(358, 204)">
+    <g fill="url(#goldPad)">
+      <rect x="-5" y="22" width="6" height="5" rx="1"/>
+      <rect x="-5" y="48" width="6" height="5" rx="1"/>
+      <rect x="-5" y="84" width="6" height="5" rx="1"/>
+      <rect x="-5" y="110" width="6" height="5" rx="1"/>
+      <rect x="183" y="22" width="6" height="5" rx="1"/>
+      <rect x="183" y="48" width="6" height="5" rx="1"/>
+      <rect x="183" y="84" width="6" height="5" rx="1"/>
+      <rect x="183" y="110" width="6" height="5" rx="1"/>
+      <rect x="74" y="-5" width="6" height="6" rx="1"/>
+      <rect x="104" y="-5" width="6" height="6" rx="1"/>
+      <rect x="74" y="143" width="6" height="6" rx="1"/>
+      <rect x="104" y="143" width="6" height="6" rx="1"/>
+    </g>
+    <rect x="0" y="0" width="184" height="144" rx="10" fill="url(#coreGrad)" stroke="#38BDF8" stroke-width="1.6"/>
+    <rect x="8" y="8" width="168" height="128" rx="6" fill="none" stroke="#1E3A5F" stroke-width="1" stroke-dasharray="4 3" class="core-ring"/>
+    <circle cx="17" cy="17" r="3" fill="#F59E0B"/>
+    <text x="92" y="42" text-anchor="middle" class="mono" font-size="9" fill="#38BDF8" letter-spacing="1.4">SILICON CORE</text>
+    <text x="92" y="68" text-anchor="middle" class="mono" font-size="21" font-weight="800" fill="#F8FAFC" letter-spacing="2">KRIXOKO</text>
+    <text x="92" y="86" text-anchor="middle" class="mono" font-size="9" fill="#94A3B8">POLYGLOT ENGINEER</text>
+    <line x1="24" y1="98" x2="160" y2="98" stroke="#1E3044" stroke-width="1"/>
+    <text x="92" y="114" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#34D399">200+ REPOS · 60+ APPS</text>
+    <text x="92" y="128" text-anchor="middle" class="mono" font-size="8.5" fill="#64748B">12 LANGS · 8 VERTICALS</text>
+  </g>
+
+  <g transform="translate(362, 390)">
+    <rect x="0" y="0" width="176" height="118" rx="8" fill="#0D1520" stroke="#233346" stroke-width="1.1"/>
+    <text x="12" y="18" class="mono" font-size="8.5" fill="#64748B" letter-spacing="0.9">BUS // TARGET RUNTIMES</text>
+    <line x1="12" y1="25" x2="164" y2="25" stroke="#1C2938" stroke-width="1"/>
+    <text x="12" y="43" class="mono" font-size="8.8" fill="#CBD5E1">Android · Windows 11</text>
+    <text x="12" y="59" class="mono" font-size="8.8" fill="#CBD5E1">Chrome · Linux · Roblox</text>
+    <line x1="12" y1="70" x2="164" y2="70" stroke="#1C2938" stroke-width="1"/>
+    <text x="12" y="86" class="mono" font-size="8.5" fill="#F59E0B">PROTOCOLS:</text>
+    <text x="12" y="102" class="mono" font-size="8.5" fill="#94A3B8">UVC · OBD2 · MCP · CDP · SQL</text>
+  </g>
+
+  <g transform="translate(24, 58)">
+    <rect x="0" y="0" width="280" height="102" rx="8" fill="#0D1520" stroke="#1E3A4C" stroke-width="1.2"/>
+    <rect x="0" y="0" width="4" height="102" rx="2" fill="#22D3EE"/>
+    <text x="14" y="20" class="mono" font-size="8.5" fill="#22D3EE" font-weight="700">IC-01 // INDUSTRIAL PLM &amp; CAD</text>
+    <text x="14" y="40" class="sans" font-size="11.5" fill="#E2E8F0" font-weight="600">Siemens Teamcenter, NX &amp; Solid Edge</text>
+    <text x="14" y="57" class="sans" font-size="10.5" fill="#94A3B8">REST APIs · SQL queries · JT 3D · Add-ins · Deploy</text>
+    <g transform="translate(14, 71)" class="mono" font-size="8.5">
+      <rect x="0" y="0" width="46" height="18" rx="3" fill="#0B2230" stroke="#1E4B63"/><text x="23" y="12" text-anchor="middle" fill="#38BDF8">Python</text>
+      <rect x="52" y="0" width="36" height="18" rx="3" fill="#0B2230" stroke="#1E4B63"/><text x="70" y="12" text-anchor="middle" fill="#38BDF8">Java</text>
+      <rect x="94" y="0" width="30" height="18" rx="3" fill="#0B2230" stroke="#1E4B63"/><text x="109" y="12" text-anchor="middle" fill="#38BDF8">TS</text>
+      <rect x="130" y="0" width="66" height="18" rx="3" fill="#0B2230" stroke="#1E4B63"/><text x="163" y="12" text-anchor="middle" fill="#38BDF8">PowerShell</text>
+      <rect x="202" y="0" width="34" height="18" rx="3" fill="#0B2230" stroke="#1E4B63"/><text x="219" y="12" text-anchor="middle" fill="#38BDF8">SQL</text>
+    </g>
+  </g>
+
+  <g transform="translate(24, 174)">
+    <rect x="0" y="0" width="280" height="102" rx="8" fill="#0D1520" stroke="#1B3D36" stroke-width="1.2"/>
+    <rect x="0" y="0" width="4" height="102" rx="2" fill="#34D399"/>
+    <text x="14" y="20" class="mono" font-size="8.5" fill="#34D399" font-weight="700">IC-02 // HARDWARE, USB &amp; IMAGING</text>
+    <text x="14" y="40" class="sans" font-size="11.5" fill="#E2E8F0" font-weight="600">UVC Cameras, Thermal, Endoscopes &amp; OTG</text>
+    <text x="14" y="57" class="sans" font-size="10.5" fill="#94A3B8">Microscopes · Capture cards · Audio/DSP · Serial</text>
+    <g transform="translate(14, 71)" class="mono" font-size="8.5">
+      <rect x="0" y="0" width="46" height="18" rx="3" fill="#0B2923" stroke="#1C594B"/><text x="23" y="12" text-anchor="middle" fill="#34D399">Kotlin</text>
+      <rect x="52" y="0" width="54" height="18" rx="3" fill="#0B2923" stroke="#1C594B"/><text x="79" y="12" text-anchor="middle" fill="#34D399">USB/UVC</text>
+      <rect x="112" y="0" width="60" height="18" rx="3" fill="#0B2923" stroke="#1C594B"/><text x="142" y="12" text-anchor="middle" fill="#34D399">Thermal</text>
+      <rect x="178" y="0" width="46" height="18" rx="3" fill="#0B2923" stroke="#1C594B"/><text x="201" y="12" text-anchor="middle" fill="#34D399">Serial</text>
+    </g>
+  </g>
+
+  <g transform="translate(24, 290)">
+    <rect x="0" y="0" width="280" height="102" rx="8" fill="#0D1520" stroke="#42311A" stroke-width="1.2"/>
+    <rect x="0" y="0" width="4" height="102" rx="2" fill="#F59E0B"/>
+    <text x="14" y="20" class="mono" font-size="8.5" fill="#F59E0B" font-weight="700">IC-03 // AUTOMOTIVE &amp; LOGISTICS</text>
+    <text x="14" y="40" class="sans" font-size="11.5" fill="#E2E8F0" font-weight="600">OBD2 Diagnostics, Fleet &amp; Acoustics</text>
+    <text x="14" y="57" class="sans" font-size="10.5" fill="#94A3B8">Vehicle telemetry · Noise mapping · Logbooks</text>
+    <g transform="translate(14, 71)" class="mono" font-size="8.5">
+      <rect x="0" y="0" width="46" height="18" rx="3" fill="#2A1F0E" stroke="#63451A"/><text x="23" y="12" text-anchor="middle" fill="#FBBF24">Kotlin</text>
+      <rect x="52" y="0" width="54" height="18" rx="3" fill="#2A1F0E" stroke="#63451A"/><text x="79" y="12" text-anchor="middle" fill="#FBBF24">OBD2/BT</text>
+      <rect x="112" y="0" width="66" height="18" rx="3" fill="#2A1F0E" stroke="#63451A"/><text x="145" y="12" text-anchor="middle" fill="#FBBF24">Audio DSP</text>
+      <rect x="184" y="0" width="44" height="18" rx="3" fill="#2A1F0E" stroke="#63451A"/><text x="206" y="12" text-anchor="middle" fill="#FBBF24">Fleet</text>
+    </g>
+  </g>
+
+  <g transform="translate(24, 406)">
+    <rect x="0" y="0" width="280" height="102" rx="8" fill="#0D1520" stroke="#1E3552" stroke-width="1.2"/>
+    <rect x="0" y="0" width="4" height="102" rx="2" fill="#38BDF8"/>
+    <text x="14" y="20" class="mono" font-size="8.5" fill="#38BDF8" font-weight="700">IC-04 // WINDOWS SYSTEMS &amp; DESKTOP</text>
+    <text x="14" y="40" class="sans" font-size="11.5" fill="#E2E8F0" font-weight="600">Storage Analytics, Virtual Cam &amp; Ink</text>
+    <text x="14" y="57" class="sans" font-size="10.5" fill="#94A3B8">Treemaps · SMART/NVMe · Pen Whiteboard · Store</text>
+    <g transform="translate(14, 71)" class="mono" font-size="8.5">
+      <rect x="0" y="0" width="54" height="18" rx="3" fill="#0E2136" stroke="#1E4670"/><text x="27" y="12" text-anchor="middle" fill="#7DD3FC">C#/.NET</text>
+      <rect x="60" y="0" width="56" height="18" rx="3" fill="#0E2136" stroke="#1E4670"/><text x="88" y="12" text-anchor="middle" fill="#7DD3FC">Avalonia</text>
+      <rect x="122" y="0" width="38" height="18" rx="3" fill="#0E2136" stroke="#1E4670"/><text x="141" y="12" text-anchor="middle" fill="#7DD3FC">Rust</text>
+      <rect x="166" y="0" width="54" height="18" rx="3" fill="#0E2136" stroke="#1E4670"/><text x="193" y="12" text-anchor="middle" fill="#7DD3FC">Tauri 2</text>
+    </g>
+  </g>
+
+  <g transform="translate(596, 58)">
+    <rect x="0" y="0" width="280" height="102" rx="8" fill="#0D1520" stroke="#352854" stroke-width="1.2"/>
+    <rect x="276" y="0" width="4" height="102" rx="2" fill="#A78BFA"/>
+    <text x="14" y="20" class="mono" font-size="8.5" fill="#A78BFA" font-weight="700">IC-05 // AI AGENTS, MCP &amp; DEV TOOLS</text>
+    <text x="14" y="40" class="sans" font-size="11.5" fill="#E2E8F0" font-weight="600">MCP Servers, Browser CDP &amp; Automation</text>
+    <text x="14" y="57" class="sans" font-size="10.5" fill="#94A3B8">CAD/3D/Game MCPs · Wasm mesh · QA/Release CI</text>
+    <g transform="translate(14, 71)" class="mono" font-size="8.5">
+      <rect x="0" y="0" width="46" height="18" rx="3" fill="#1F1636" stroke="#473278"/><text x="23" y="12" text-anchor="middle" fill="#C4B5FD">Python</text>
+      <rect x="52" y="0" width="42" height="18" rx="3" fill="#1F1636" stroke="#473278"/><text x="73" y="12" text-anchor="middle" fill="#C4B5FD">TS/JS</text>
+      <rect x="100" y="0" width="28" height="18" rx="3" fill="#1F1636" stroke="#473278"/><text x="114" y="12" text-anchor="middle" fill="#C4B5FD">Go</text>
+      <rect x="134" y="0" width="40" height="18" rx="3" fill="#1F1636" stroke="#473278"/><text x="154" y="12" text-anchor="middle" fill="#C4B5FD">Wasm</text>
+      <rect x="180" y="0" width="38" height="18" rx="3" fill="#1F1636" stroke="#473278"/><text x="199" y="12" text-anchor="middle" fill="#C4B5FD">MCP</text>
+    </g>
+  </g>
+
+  <g transform="translate(596, 174)">
+    <rect x="0" y="0" width="280" height="102" rx="8" fill="#0D1520" stroke="#183F3E" stroke-width="1.2"/>
+    <rect x="276" y="0" width="4" height="102" rx="2" fill="#2DD4BF"/>
+    <text x="14" y="20" class="mono" font-size="8.5" fill="#2DD4BF" font-weight="700">IC-06 // MOBILE &amp; CONSUMER APPS</text>
+    <text x="14" y="40" class="sans" font-size="11.5" fill="#E2E8F0" font-weight="600">50+ Native Android &amp; Flutter Releases</text>
+    <text x="14" y="57" class="sans" font-size="10.5" fill="#94A3B8">Camera/Stop-motion · PDF · NetAdmin · Labels</text>
+    <g transform="translate(14, 71)" class="mono" font-size="8.5">
+      <rect x="0" y="0" width="46" height="18" rx="3" fill="#0A2828" stroke="#1A5C5B"/><text x="23" y="12" text-anchor="middle" fill="#5EEAD4">Kotlin</text>
+      <rect x="52" y="0" width="76" height="18" rx="3" fill="#0A2828" stroke="#1A5C5B"/><text x="90" y="12" text-anchor="middle" fill="#5EEAD4">Dart/Flutter</text>
+      <rect x="134" y="0" width="60" height="18" rx="3" fill="#0A2828" stroke="#1A5C5B"/><text x="164" y="12" text-anchor="middle" fill="#5EEAD4">Android</text>
+      <rect x="200" y="0" width="46" height="18" rx="3" fill="#0A2828" stroke="#1A5C5B"/><text x="223" y="12" text-anchor="middle" fill="#5EEAD4">QA/CI</text>
+    </g>
+  </g>
+
+  <g transform="translate(596, 290)">
+    <rect x="0" y="0" width="280" height="102" rx="8" fill="#0D1520" stroke="#4A2130" stroke-width="1.2"/>
+    <rect x="276" y="0" width="4" height="102" rx="2" fill="#FB7185"/>
+    <text x="14" y="20" class="mono" font-size="8.5" fill="#FB7185" font-weight="700">IC-07 // GAME DEV &amp; 3D GRAPHICS</text>
+    <text x="14" y="40" class="sans" font-size="11.5" fill="#E2E8F0" font-weight="600">Roblox Physics Arenas &amp; 3D Asset Tech</text>
+    <text x="14" y="57" class="sans" font-size="10.5" fill="#94A3B8">Ragdoll melee · Modular cores · 3D gen tools</text>
+    <g transform="translate(14, 71)" class="mono" font-size="8.5">
+      <rect x="0" y="0" width="38" height="18" rx="3" fill="#2E131D" stroke="#6E2841"/><text x="19" y="12" text-anchor="middle" fill="#FDA4AF">Luau</text>
+      <rect x="44" y="0" width="34" height="18" rx="3" fill="#2E131D" stroke="#6E2841"/><text x="61" y="12" text-anchor="middle" fill="#FDA4AF">Lua</text>
+      <rect x="84" y="0" width="30" height="18" rx="3" fill="#2E131D" stroke="#6E2841"/><text x="99" y="12" text-anchor="middle" fill="#FDA4AF">TS</text>
+      <rect x="120" y="0" width="54" height="18" rx="3" fill="#2E131D" stroke="#6E2841"/><text x="147" y="12" text-anchor="middle" fill="#FDA4AF">Physics</text>
+      <rect x="180" y="0" width="50" height="18" rx="3" fill="#2E131D" stroke="#6E2841"/><text x="205" y="12" text-anchor="middle" fill="#FDA4AF">3D/GLB</text>
+    </g>
+  </g>
+
+  <g transform="translate(596, 406)">
+    <rect x="0" y="0" width="280" height="102" rx="8" fill="#0D1520" stroke="#2D3E1C" stroke-width="1.2"/>
+    <rect x="276" y="0" width="4" height="102" rx="2" fill="#A3E635"/>
+    <text x="14" y="20" class="mono" font-size="8.5" fill="#A3E635" font-weight="700">IC-08 // IOT, EDTECH &amp; HEALTHTECH</text>
+    <text x="14" y="40" class="sans" font-size="11.5" fill="#E2E8F0" font-weight="600">Smart Home, Learning &amp; Health Apps</text>
+    <text x="14" y="57" class="sans" font-size="10.5" fill="#94A3B8">Home Assistant · Literacy/School · CGM · Retail</text>
+    <g transform="translate(14, 71)" class="mono" font-size="8.5">
+      <rect x="0" y="0" width="46" height="18" rx="3" fill="#1C290E" stroke="#43631E"/><text x="23" y="12" text-anchor="middle" fill="#BEF264">Python</text>
+      <rect x="52" y="0" width="46" height="18" rx="3" fill="#1C290E" stroke="#43631E"/><text x="75" y="12" text-anchor="middle" fill="#BEF264">Kotlin</text>
+      <rect x="104" y="0" width="38" height="18" rx="3" fill="#1C290E" stroke="#43631E"/><text x="123" y="12" text-anchor="middle" fill="#BEF264">Dart</text>
+      <rect x="148" y="0" width="30" height="18" rx="3" fill="#1C290E" stroke="#43631E"/><text x="163" y="12" text-anchor="middle" fill="#BEF264">JS</text>
+      <rect x="184" y="0" width="34" height="18" rx="3" fill="#1C290E" stroke="#43631E"/><text x="201" y="12" text-anchor="middle" fill="#BEF264">IoT</text>
+    </g>
+  </g>
+
+  <text x="26" y="531" class="mono" font-size="8.8" fill="#475569">BOARD REV: 2026.12 · LAYER: TOP_SIGNAL · ALL TRACES VERIFIED</text>
+  <text x="720" y="531" class="mono" font-size="8.8" fill="#475569">DESIGNED FOR KRIXOKO</text>
+</svg>

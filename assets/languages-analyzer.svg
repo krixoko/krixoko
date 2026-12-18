@@ -1,0 +1,284 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 462" width="900" height="462" role="img" aria-label="KRIXOKO 12-Channel Polyglot Logic Analyzer">
+  <defs>
+    <linearGradient id="laBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0E141C"/>
+      <stop offset="100%" stop-color="#080C12"/>
+    </linearGradient>
+    <linearGradient id="cursorGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="busClip">
+      <rect x="206" y="42" width="538" height="392"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; }
+    .sweep { animation: sweepX 7.5s linear infinite; }
+    @keyframes sweepX {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(538px); }
+    }
+  </style>
+
+  <rect x="2" y="2" width="896" height="458" rx="14" fill="url(#laBg)" stroke="#223041" stroke-width="1.5"/>
+
+  <line x1="20" y1="40" x2="880" y2="40" stroke="#1C2836" stroke-width="1"/>
+  <text x="24" y="26" class="mono" font-size="10.5" fill="#94A3B8" font-weight="700" letter-spacing="1.2">LA-12 // POLYGLOT PROTOCOL &amp; LANGUAGE ANALYZER</text>
+  <text x="646" y="26" class="mono" font-size="9.5" fill="#64748B">DECODER: REAL REPO TELEMETRY · 12 CH</text>
+
+  <rect x="16" y="44" width="868" height="22" rx="4" fill="#0A1018"/>
+  <text x="26" y="58" class="mono" font-size="8.5" fill="#64748B">CH / LANGUAGE</text>
+  <text x="214" y="58" class="mono" font-size="8.5" fill="#475569">00ms</text>
+  <text x="304" y="58" class="mono" font-size="8.5" fill="#475569">20ms</text>
+  <text x="394" y="58" class="mono" font-size="8.5" fill="#475569">40ms</text>
+  <text x="484" y="58" class="mono" font-size="8.5" fill="#475569">60ms</text>
+  <text x="574" y="58" class="mono" font-size="8.5" fill="#475569">80ms</text>
+  <text x="664" y="58" class="mono" font-size="8.5" fill="#475569">100ms</text>
+  <text x="760" y="58" class="mono" font-size="8.5" fill="#64748B">DUTY CYCLE</text>
+
+  <g stroke="#141F2D" stroke-width="1" stroke-dasharray="2 3">
+    <line x1="214" y1="68" x2="214" y2="434"/>
+    <line x1="304" y1="68" x2="304" y2="434"/>
+    <line x1="394" y1="68" x2="394" y2="434"/>
+    <line x1="484" y1="68" x2="484" y2="434"/>
+    <line x1="574" y1="68" x2="574" y2="434"/>
+    <line x1="664" y1="68" x2="664" y2="434"/>
+  </g>
+
+  <g transform="translate(0, 72)">
+    <rect x="16" y="0" width="868" height="27" rx="4" fill="#0D141F"/>
+    <rect x="16" y="0" width="4" height="27" rx="2" fill="#A78BFA"/>
+    <text x="28" y="17" class="mono" font-size="9" fill="#64748B">CH00</text>
+    <text x="62" y="17" class="mono" font-size="10.5" font-weight="700" fill="#DDD6FE">Kotlin</text>
+    <polygon points="214,13.5 220,4 374,4 380,13.5 374,23 220,23" fill="#231942" stroke="#8B5CF6" stroke-width="1"/>
+    <text x="297" y="16.5" text-anchor="middle" class="mono" font-size="8.8" fill="#EDE9FE">60+ Native Android Apps</text>
+    <polygon points="384,13.5 390,4 554,4 560,13.5 554,23 390,23" fill="#231942" stroke="#8B5CF6" stroke-width="1"/>
+    <text x="472" y="16.5" text-anchor="middle" class="mono" font-size="8.8" fill="#EDE9FE">USB/UVC · Thermal · OTG</text>
+    <polygon points="564,13.5 570,4 734,4 740,13.5 734,23 570,23" fill="#231942" stroke="#8B5CF6" stroke-width="1"/>
+    <text x="652" y="16.5" text-anchor="middle" class="mono" font-size="8.8" fill="#EDE9FE">OBD2 · Audio DSP · PDF</text>
+    <g transform="translate(760, 8)">
+      <rect x="0" y="0" width="10" height="11" rx="2" fill="#A78BFA"/><rect x="14" y="0" width="10" height="11" rx="2" fill="#A78BFA"/>
+      <rect x="28" y="0" width="10" height="11" rx="2" fill="#A78BFA"/><rect x="42" y="0" width="10" height="11" rx="2" fill="#A78BFA"/>
+      <rect x="56" y="0" width="10" height="11" rx="2" fill="#A78BFA"/><rect x="70" y="0" width="10" height="11" rx="2" fill="#A78BFA"/>
+      <text x="88" y="9" class="mono" font-size="8.5" fill="#A78BFA">CORE</text>
+    </g>
+  </g>
+
+  <g transform="translate(0, 102)">
+    <rect x="16" y="0" width="868" height="27" rx="4" fill="#0B111A"/>
+    <rect x="16" y="0" width="4" height="27" rx="2" fill="#38BDF8"/>
+    <text x="28" y="17" class="mono" font-size="9" fill="#64748B">CH01</text>
+    <text x="62" y="17" class="mono" font-size="10.5" font-weight="700" fill="#BAE6FD">Python</text>
+    <polygon points="214,13.5 220,4 388,4 394,13.5 388,23 220,23" fill="#0D2538" stroke="#0EA5E9" stroke-width="1"/>
+    <text x="304" y="16.5" text-anchor="middle" class="mono" font-size="8.8" fill="#E0F2FE">Siemens NX / CAD MCP &amp; PLM</text>
+    <polygon points="398,13.5 404,4 560,4 566,13.5 560,23 404,23" fill="#0D2538" stroke="#0EA5E9" stroke-width="1"/>
+    <text x="482" y="16.5" text-anchor="middle" class="mono" font-size="8.8" fill="#E0F2FE">AI Agents &amp; FastAPI</text>
+    <polygon points="570,13.5 576,4 734,4 740,13.5 734,23 576,23" fill="#0D2538" stroke="#0EA5E9" stroke-width="1"/>
+    <text x="655" y="16.5" text-anchor="middle" class="mono" font-size="8.8" fill="#E0F2FE">QA Automation · Home Asst</text>
+    <g transform="translate(760, 8)">
+      <rect x="0" y="0" width="10" height="11" rx="2" fill="#38BDF8"/><rect x="14" y="0" width="10" height="11" rx="2" fill="#38BDF8"/>
+      <rect x="28" y="0" width="10" height="11" rx="2" fill="#38BDF8"/><rect x="42" y="0" width="10" height="11" rx="2" fill="#38BDF8"/>
+      <rect x="56" y="0" width="10" height="11" rx="2" fill="#38BDF8"/><rect x="70" y="0" width="10" height="11" rx="2" fill="#38BDF8"/>
+      <text x="88" y="9" class="mono" font-size="8.5" fill="#38BDF8">CORE</text>
+    </g>
+  </g>
+
+  <g transform="translate(0, 132)">
+    <rect x="16" y="0" width="868" height="27" rx="4" fill="#0D141F"/>
+    <rect x="16" y="0" width="4" height="27" rx="2" fill="#60A5FA"/>
+    <text x="28" y="17" class="mono" font-size="9" fill="#64748B">CH02</text>
+    <text x="62" y="17" class="mono" font-size="10.5" font-weight="700" fill="#BFDBFE">TypeScript</text>
+    <polygon points="214,13.5 220,4 378,4 384,13.5 378,23 220,23" fill="#11213D" stroke="#3B82F6" stroke-width="1"/>
+    <text x="299" y="16.5" text-anchor="middle" class="mono" font-size="8.8" fill="#DBEAFE">Tauri 2 Pen Whiteboard</text>
+    <polygon points="388,13.5 394,4 568,4 574,13.5 568,23 394,23" fill="#11213D" stroke="#3B82F6" stroke-width="1"/>
+    <text x="481" y="16.5" text-anchor="middle" class="mono" font-size="8.8" fill="#DBEAFE">Teamcenter JT/3D Workspace</text>
+    <polygon points="578,13.5 584,4 734,4 740,13.5 734,23 584,23" fill="#11213D" stroke="#3B82F6" stroke-width="1"/>
+    <text x="659" y="16.5" text-anchor="middle" class="mono" font-size="8.8" fill="#DBEAFE">MCP &amp; Browser Extensions</text>
+    <g transform="translate(760, 8)">
+      <rect x="0" y="0" width="10" height="11" rx="2" fill="#60A5FA"/><rect x="14" y="0" width="10" height="11" rx="2" fill="#60A5FA"/>
+      <rect x="28" y="0" width="10" height="11" rx="2" fill="#60A5FA"/><rect x="42" y="0" width="10" height="11" rx="2" fill="#60A5FA"/>
+      <rect x="56" y="0" width="10" height="11" rx="2" fill="#60A5FA"/><rect x="70" y="0" width="10" height="11" rx="2" fill="#1E293B"/>
+      <text x="88" y="9" class="mono" font-size="8.5" fill="#60A5FA">HIGH</text>
+    </g>
+  </g>
+
+  <g transform="translate(0, 162)">
+    <rect x="16" y="0" width="868" height="27" rx="4" fill="#0B111A"/>
+    <rect x="16" y="0" width="4" height="27" rx="2" fill="#FBBF24"/>
+    <text x="28" y="17" class="mono" font-size="9" fill="#64748B">CH03</text>
+    <text x="62" y="17" class="mono" font-size="10.5" font-weight="700" fill="#FEF08A">JavaScript</text>
+    <polygon points="214,13.5 220,4 404,4 410,13.5 404,23 220,23" fill="#2B210B" stroke="#D97706" stroke-width="1"/>
+    <text x="312" y="16.5" text-anchor="middle" class="mono" font-size="8.8" fill="#FEF3C7">Chrome CDP over Wasm Mesh</text>
+    <polygon points="414,13.5 420,4 584,4 590,13.5 584,23 420,23" fill="#2B210B" stroke="#D97706" stroke-width="1"/>
+    <text x="502" y="16.5" text-anchor="middle" class="mono" font-size="8.8" fill="#FEF3C7">PLM REST Browser Add-ons</text>
+    <polygon points="594,13.5 600,4 734,4 740,13.5 734,23 600,23" fill="#2B210B" stroke="#D97706" stroke-width="1"/>
+    <text x="667" y="16.5" text-anchor="middle" class="mono" font-size="8.8" fill="#FEF3C7">3D / MCP Node Tools</text>
+    <g transform="translate(760, 8)">
+      <rect x="0" y="0" width="10" height="11" rx="2" fill="#FBBF24"/><rect x="14" y="0" width="10" height="11" rx="2" fill="#FBBF24"/>
+      <rect x="28" y="0" width="10" height="11" rx="2" fill="#FBBF24"/><rect x="42" y="0" width="10" height="11" rx="2" fill="#FBBF24"/>
+      <rect x="56" y="0" width="10" height="11" rx="2" fill="#FBBF24"/><rect x="70" y="0" width="10" height="11" rx="2" fill="#1E293B"/>
+      <text x="88" y="9" class="mono" font-size="8.5" fill="#FBBF24">HIGH</text>
+    </g>
+  </g>
+
+  <g transform="translate(0, 192)">
+    <rect x="16" y="0" width="868" height="27" rx="4" fill="#0D141F"/>
+    <rect x="16" y="0" width="4" height="27" rx="2" fill="#34D399"/>
+    <text x="28" y="17" class="mono" font-size="9" fill="#64748B">CH04</text>
+    <text x="62" y="17" class="mono" font-size="10.5" font-weight="700" fill="#A7F3D0">C# / .NET</text>
+    <polygon points="214,13.5 220,4 422,4 428,13.5 422,23 220,23" fill="#0B2921" stroke="#10B981" stroke-width="1"/>
+    <text x="321" y="16.5" text-anchor="middle" class="mono" font-size="8.8" fill="#D1FAE5">Avalonia DiskStats · SMART/NVMe</text>
+    <polygon points="432,13.5 438,4 606,4 612,13.5 606,23 438,23" fill="#0B2921" stroke="#10B981" stroke-width="1"/>
+    <text x="522" y="16.5" text-anchor="middle" class="mono" font-size="8.8" fill="#D1FAE5">Win11 Virtual Camera Loop</text>
+    <polygon points="616,13.5 622,4 734,4 740,13.5 734,23 622,23" fill="#0B2921" stroke="#10B981" stroke-width="1"/>
+    <text x="678" y="16.5" text-anchor="middle" class="mono" font-size="8.8" fill="#D1FAE5">Screen Capture Suite</text>
+    <g transform="translate(760, 8)">
+      <rect x="0" y="0" width="10" height="11" rx="2" fill="#34D399"/><rect x="14" y="0" width="10" height="11" rx="2" fill="#34D399"/>
+      <rect x="28" y="0" width="10" height="11" rx="2" fill="#34D399"/><rect x="42" y="0" width="10" height="11" rx="2" fill="#34D399"/>
+      <rect x="56" y="0" width="10" height="11" rx="2" fill="#34D399"/><rect x="70" y="0" width="10" height="11" rx="2" fill="#1E293B"/>
+      <text x="88" y="9" class="mono" font-size="8.5" fill="#34D399">HIGH</text>
+    </g>
+  </g>
+
+  <g transform="translate(0, 222)">
+    <rect x="16" y="0" width="868" height="27" rx="4" fill="#0B111A"/>
+    <rect x="16" y="0" width="4" height="27" rx="2" fill="#FB923C"/>
+    <text x="28" y="17" class="mono" font-size="9" fill="#64748B">CH05</text>
+    <text x="62" y="17" class="mono" font-size="10.5" font-weight="700" fill="#FED7AA">Rust</text>
+    <line x1="214" y1="13.5" x2="254" y2="13.5" stroke="#9A3412" stroke-width="1.4"/>
+    <polygon points="254,13.5 260,4 468,4 474,13.5 468,23 260,23" fill="#2E160B" stroke="#EA580C" stroke-width="1"/>
+    <text x="364" y="16.5" text-anchor="middle" class="mono" font-size="8.8" fill="#FFEDD5">Tauri 2 Native Desktop Backends</text>
+    <polygon points="478,13.5 484,4 662,4 668,13.5 662,23 484,23" fill="#2E160B" stroke="#EA580C" stroke-width="1"/>
+    <text x="573" y="16.5" text-anchor="middle" class="mono" font-size="8.8" fill="#FFEDD5">Windows Ink &amp; PDF Bridge</text>
+    <line x1="668" y1="13.5" x2="740" y2="13.5" stroke="#9A3412" stroke-width="1.4"/>
+    <g transform="translate(760, 8)">
+      <rect x="0" y="0" width="10" height="11" rx="2" fill="#FB923C"/><rect x="14" y="0" width="10" height="11" rx="2" fill="#FB923C"/>
+      <rect x="28" y="0" width="10" height="11" rx="2" fill="#FB923C"/><rect x="42" y="0" width="10" height="11" rx="2" fill="#FB923C"/>
+      <rect x="56" y="0" width="10" height="11" rx="2" fill="#1E293B"/><rect x="70" y="0" width="10" height="11" rx="2" fill="#1E293B"/>
+      <text x="88" y="9" class="mono" font-size="8.5" fill="#FB923C">PROD</text>
+    </g>
+  </g>
+
+  <g transform="translate(0, 252)">
+    <rect x="16" y="0" width="868" height="27" rx="4" fill="#0D141F"/>
+    <rect x="16" y="0" width="4" height="27" rx="2" fill="#FB7185"/>
+    <text x="28" y="17" class="mono" font-size="9" fill="#64748B">CH06</text>
+    <text x="62" y="17" class="mono" font-size="10.5" font-weight="700" fill="#FECDD3">Luau / Lua</text>
+    <polygon points="214,13.5 220,4 416,4 422,13.5 416,23 220,23" fill="#31121E" stroke="#E11D48" stroke-width="1"/>
+    <text x="318" y="16.5" text-anchor="middle" class="mono" font-size="8.8" fill="#FFE4E6">Roblox Physics Melee &amp; AI Bots</text>
+    <polygon points="426,13.5 432,4 624,4 630,13.5 624,23 432,23" fill="#31121E" stroke="#E11D48" stroke-width="1"/>
+    <text x="528" y="16.5" text-anchor="middle" class="mono" font-size="8.8" fill="#FFE4E6">Modular Game Cores &amp; Tycoons</text>
+    <line x1="630" y1="13.5" x2="740" y2="13.5" stroke="#881337" stroke-width="1.4"/>
+    <g transform="translate(760, 8)">
+      <rect x="0" y="0" width="10" height="11" rx="2" fill="#FB7185"/><rect x="14" y="0" width="10" height="11" rx="2" fill="#FB7185"/>
+      <rect x="28" y="0" width="10" height="11" rx="2" fill="#FB7185"/><rect x="42" y="0" width="10" height="11" rx="2" fill="#FB7185"/>
+      <rect x="56" y="0" width="10" height="11" rx="2" fill="#1E293B"/><rect x="70" y="0" width="10" height="11" rx="2" fill="#1E293B"/>
+      <text x="88" y="9" class="mono" font-size="8.5" fill="#FB7185">PROD</text>
+    </g>
+  </g>
+
+  <g transform="translate(0, 282)">
+    <rect x="16" y="0" width="868" height="27" rx="4" fill="#0B111A"/>
+    <rect x="16" y="0" width="4" height="27" rx="2" fill="#22D3EE"/>
+    <text x="28" y="17" class="mono" font-size="9" fill="#64748B">CH07</text>
+    <text x="62" y="17" class="mono" font-size="10.5" font-weight="700" fill="#A5F3FC">Dart / Flutter</text>
+    <line x1="214" y1="13.5" x2="246" y2="13.5" stroke="#155E75" stroke-width="1.4"/>
+    <polygon points="246,13.5 252,4 446,4 452,13.5 446,23 252,23" fill="#0A2833" stroke="#06B6D4" stroke-width="1"/>
+    <text x="349" y="16.5" text-anchor="middle" class="mono" font-size="8.8" fill="#CFFAFE">EdTech &amp; School Learning Apps</text>
+    <polygon points="456,13.5 462,4 654,4 660,13.5 654,23 462,23" fill="#0A2833" stroke="#06B6D4" stroke-width="1"/>
+    <text x="558" y="16.5" text-anchor="middle" class="mono" font-size="8.8" fill="#CFFAFE">Cross-Platform Utility UIs</text>
+    <line x1="660" y1="13.5" x2="740" y2="13.5" stroke="#155E75" stroke-width="1.4"/>
+    <g transform="translate(760, 8)">
+      <rect x="0" y="0" width="10" height="11" rx="2" fill="#22D3EE"/><rect x="14" y="0" width="10" height="11" rx="2" fill="#22D3EE"/>
+      <rect x="28" y="0" width="10" height="11" rx="2" fill="#22D3EE"/><rect x="42" y="0" width="10" height="11" rx="2" fill="#22D3EE"/>
+      <rect x="56" y="0" width="10" height="11" rx="2" fill="#1E293B"/><rect x="70" y="0" width="10" height="11" rx="2" fill="#1E293B"/>
+      <text x="88" y="9" class="mono" font-size="8.5" fill="#22D3EE">PROD</text>
+    </g>
+  </g>
+
+  <g transform="translate(0, 312)">
+    <rect x="16" y="0" width="868" height="27" rx="4" fill="#0D141F"/>
+    <rect x="16" y="0" width="4" height="27" rx="2" fill="#818CF8"/>
+    <text x="28" y="17" class="mono" font-size="9" fill="#64748B">CH08</text>
+    <text x="62" y="17" class="mono" font-size="10.5" font-weight="700" fill="#C7D2FE">PowerShell</text>
+    <polygon points="214,13.5 220,4 434,4 440,13.5 434,23 220,23" fill="#171A38" stroke="#6366F1" stroke-width="1"/>
+    <text x="327" y="16.5" text-anchor="middle" class="mono" font-size="8.8" fill="#E0E7FF">Microsoft Store &amp; Partner Center CI</text>
+    <polygon points="444,13.5 450,4 662,4 668,13.5 662,23 450,23" fill="#171A38" stroke="#6366F1" stroke-width="1"/>
+    <text x="556" y="16.5" text-anchor="middle" class="mono" font-size="8.8" fill="#E0E7FF">Teamcenter Windows Quickdeploy</text>
+    <line x1="668" y1="13.5" x2="740" y2="13.5" stroke="#3730A3" stroke-width="1.4"/>
+    <g transform="translate(760, 8)">
+      <rect x="0" y="0" width="10" height="11" rx="2" fill="#818CF8"/><rect x="14" y="0" width="10" height="11" rx="2" fill="#818CF8"/>
+      <rect x="28" y="0" width="10" height="11" rx="2" fill="#818CF8"/><rect x="42" y="0" width="10" height="11" rx="2" fill="#818CF8"/>
+      <rect x="56" y="0" width="10" height="11" rx="2" fill="#1E293B"/><rect x="70" y="0" width="10" height="11" rx="2" fill="#1E293B"/>
+      <text x="88" y="9" class="mono" font-size="8.5" fill="#818CF8">OPS</text>
+    </g>
+  </g>
+
+  <g transform="translate(0, 342)">
+    <rect x="16" y="0" width="868" height="27" rx="4" fill="#0B111A"/>
+    <rect x="16" y="0" width="4" height="27" rx="2" fill="#F59E0B"/>
+    <text x="28" y="17" class="mono" font-size="9" fill="#64748B">CH09</text>
+    <text x="62" y="17" class="mono" font-size="10.5" font-weight="700" fill="#FDE68A">Java</text>
+    <line x1="214" y1="13.5" x2="270" y2="13.5" stroke="#78350F" stroke-width="1.4"/>
+    <polygon points="270,13.5 276,4 484,4 490,13.5 484,23 276,23" fill="#2A1D0A" stroke="#D97706" stroke-width="1"/>
+    <text x="380" y="16.5" text-anchor="middle" class="mono" font-size="8.8" fill="#FEF3C7">Teamcenter-to-REST API Bridges</text>
+    <polygon points="494,13.5 500,4 676,4 682,13.5 676,23 500,23" fill="#2A1D0A" stroke="#D97706" stroke-width="1"/>
+    <text x="588" y="16.5" text-anchor="middle" class="mono" font-size="8.8" fill="#FEF3C7">Enterprise PLM / Android</text>
+    <line x1="682" y1="13.5" x2="740" y2="13.5" stroke="#78350F" stroke-width="1.4"/>
+    <g transform="translate(760, 8)">
+      <rect x="0" y="0" width="10" height="11" rx="2" fill="#F59E0B"/><rect x="14" y="0" width="10" height="11" rx="2" fill="#F59E0B"/>
+      <rect x="28" y="0" width="10" height="11" rx="2" fill="#F59E0B"/><rect x="42" y="0" width="10" height="11" rx="2" fill="#1E293B"/>
+      <rect x="56" y="0" width="10" height="11" rx="2" fill="#1E293B"/><rect x="70" y="0" width="10" height="11" rx="2" fill="#1E293B"/>
+      <text x="88" y="9" class="mono" font-size="8.5" fill="#F59E0B">PLM</text>
+    </g>
+  </g>
+
+  <g transform="translate(0, 372)">
+    <rect x="16" y="0" width="868" height="27" rx="4" fill="#0D141F"/>
+    <rect x="16" y="0" width="4" height="27" rx="2" fill="#2DD4BF"/>
+    <text x="28" y="17" class="mono" font-size="9" fill="#64748B">CH10</text>
+    <text x="62" y="17" class="mono" font-size="10.5" font-weight="700" fill="#99F6E4">Go</text>
+    <line x1="214" y1="13.5" x2="296" y2="13.5" stroke="#115E59" stroke-width="1.4"/>
+    <polygon points="296,13.5 302,4 522,4 528,13.5 522,23 302,23" fill="#0B2928" stroke="#14B8A6" stroke-width="1"/>
+    <text x="412" y="16.5" text-anchor="middle" class="mono" font-size="8.8" fill="#CCFBF1">API Gateways &amp; Network Proxies</text>
+    <line x1="528" y1="13.5" x2="740" y2="13.5" stroke="#115E59" stroke-width="1.4"/>
+    <g transform="translate(760, 8)">
+      <rect x="0" y="0" width="10" height="11" rx="2" fill="#2DD4BF"/><rect x="14" y="0" width="10" height="11" rx="2" fill="#2DD4BF"/>
+      <rect x="28" y="0" width="10" height="11" rx="2" fill="#2DD4BF"/><rect x="42" y="0" width="10" height="11" rx="2" fill="#1E293B"/>
+      <rect x="56" y="0" width="10" height="11" rx="2" fill="#1E293B"/><rect x="70" y="0" width="10" height="11" rx="2" fill="#1E293B"/>
+      <text x="88" y="9" class="mono" font-size="8.5" fill="#2DD4BF">NET</text>
+    </g>
+  </g>
+
+  <g transform="translate(0, 402)">
+    <rect x="16" y="0" width="868" height="27" rx="4" fill="#0B111A"/>
+    <rect x="16" y="0" width="4" height="27" rx="2" fill="#A3E635"/>
+    <text x="28" y="17" class="mono" font-size="9" fill="#64748B">CH11</text>
+    <text x="62" y="17" class="mono" font-size="10.5" font-weight="700" fill="#D9F99D">SQL &amp; Bash</text>
+    <polygon points="214,13.5 220,4 446,4 452,13.5 446,23 220,23" fill="#19280D" stroke="#84CC16" stroke-width="1"/>
+    <text x="333" y="16.5" text-anchor="middle" class="mono" font-size="8.8" fill="#ECFCCB">Teamcenter DB Inspection &amp; Queries</text>
+    <polygon points="456,13.5 462,4 696,4 702,13.5 696,23 462,23" fill="#19280D" stroke="#84CC16" stroke-width="1"/>
+    <text x="579" y="16.5" text-anchor="middle" class="mono" font-size="8.8" fill="#ECFCCB">Elastic Search API · Linux Ops</text>
+    <line x1="702" y1="13.5" x2="740" y2="13.5" stroke="#3F6212" stroke-width="1.4"/>
+    <g transform="translate(760, 8)">
+      <rect x="0" y="0" width="10" height="11" rx="2" fill="#A3E635"/><rect x="14" y="0" width="10" height="11" rx="2" fill="#A3E635"/>
+      <rect x="28" y="0" width="10" height="11" rx="2" fill="#A3E635"/><rect x="42" y="0" width="10" height="11" rx="2" fill="#A3E635"/>
+      <rect x="56" y="0" width="10" height="11" rx="2" fill="#1E293B"/><rect x="70" y="0" width="10" height="11" rx="2" fill="#1E293B"/>
+      <text x="88" y="9" class="mono" font-size="8.5" fill="#A3E635">DATA</text>
+    </g>
+  </g>
+
+  <g clip-path="url(#busClip)">
+    <g class="sweep">
+      <rect x="190" y="66" width="32" height="366" fill="url(#cursorGrad)"/>
+      <line x1="206" y1="66" x2="206" y2="432" stroke="#22D3EE" stroke-width="1" stroke-opacity="0.7"/>
+    </g>
+  </g>
+
+  <text x="24" y="449" class="mono" font-size="8.8" fill="#475569">TRIGGER: RISING EDGE · SAMPLE: 200+ REPOS · NO AUTO-GENERATED HTML-BIAS STATS</text>
+  <text x="738" y="449" class="mono" font-size="8.8" fill="#475569">STATUS: LOCKED</text>
+</svg>
